@@ -14,3 +14,4 @@ Notes follow the lecture content. Tables and merged diagrams reorganize it, and 
 | 1.5 | Kimball's Dimensional Modeling | [lectures/01-5-kimball-dimensional-modeling.md](lectures/01-5-kimball-dimensional-modeling.md) |
 | 1.8 | Data Vault 2.0 | [lectures/01-8-data-vault-2-0.md](lectures/01-8-data-vault-2-0.md) |
 | 2.1 | Modern Gold-Layer Use Cases | [lectures/02-1-modern-gold-layer-use-cases.md](lectures/02-1-modern-gold-layer-use-cases.md) |
+| 2.2 | Combining Modeling Approaches | [lectures/02-2-combining-modeling-approaches.md](lectures/02-2-combining-modeling-approaches.md) |
