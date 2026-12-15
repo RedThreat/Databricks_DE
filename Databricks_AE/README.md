@@ -10,3 +10,4 @@ Notes follow the lecture content. Tables and merged diagrams reorganize it, and 
 |---|---|---|
 | 1.1 | Lakehouse Architecture Recap | [lectures/01-1-lakehouse-architecture-recap.md](lectures/01-1-lakehouse-architecture-recap.md) |
 | 1.2 | Data Warehouse Overview | [lectures/01-2-data-warehouse-overview.md](lectures/01-2-data-warehouse-overview.md) |
+| 1.3 | Inmon's Corporate Information Factory | [lectures/01-3-inmon-corporate-information-factory.md](lectures/01-3-inmon-corporate-information-factory.md) |
