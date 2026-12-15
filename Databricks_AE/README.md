@@ -1,0 +1,12 @@
+# Databricks Analytics Engineer — study notes
+
+Lecture notes for the Databricks **Analytics Engineer** learning path (Databricks Partner Academy). Each lecture has its own Markdown file in `lectures/`; diagrams are in `assets/`.
+
+Notes follow the lecture content. Tables and merged diagrams reorganize it, and the **Exam tips** at the end of each lecture are my own additions, not lecture content.
+
+## Lectures
+
+| # | Lecture | Notes |
+|---|---|---|
+| 1.1 | Lakehouse Architecture Recap | [lectures/01-1-lakehouse-architecture-recap.md](lectures/01-1-lakehouse-architecture-recap.md) |
+| 1.2 | Data Warehouse Overview | [lectures/01-2-data-warehouse-overview.md](lectures/01-2-data-warehouse-overview.md) |
