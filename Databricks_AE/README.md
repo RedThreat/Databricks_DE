@@ -15,3 +15,5 @@ Notes follow the lecture content. Tables and merged diagrams reorganize it, and 
 | 1.8 | Data Vault 2.0 | [lectures/01-8-data-vault-2-0.md](lectures/01-8-data-vault-2-0.md) |
 | 2.1 | Modern Gold-Layer Use Cases | [lectures/02-1-modern-gold-layer-use-cases.md](lectures/02-1-modern-gold-layer-use-cases.md) |
 | 2.2 | Combining Modeling Approaches | [lectures/02-2-combining-modeling-approaches.md](lectures/02-2-combining-modeling-approaches.md) |
+| 3.1 | Defining Data Products | [lectures/03-1-defining-data-products.md](lectures/03-1-defining-data-products.md) |
+| 3.2 | Summary and Next Steps | [lectures/03-2-summary-and-next-steps.md](lectures/03-2-summary-and-next-steps.md) |
