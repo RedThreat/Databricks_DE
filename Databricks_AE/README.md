@@ -12,3 +12,4 @@ Notes follow the lecture content. Tables and merged diagrams reorganize it, and 
 | 1.2 | Data Warehouse Overview | [lectures/01-2-data-warehouse-overview.md](lectures/01-2-data-warehouse-overview.md) |
 | 1.3 | Inmon's Corporate Information Factory | [lectures/01-3-inmon-corporate-information-factory.md](lectures/01-3-inmon-corporate-information-factory.md) |
 | 1.5 | Kimball's Dimensional Modeling | [lectures/01-5-kimball-dimensional-modeling.md](lectures/01-5-kimball-dimensional-modeling.md) |
+| 1.8 | Data Vault 2.0 | [lectures/01-8-data-vault-2-0.md](lectures/01-8-data-vault-2-0.md) |
